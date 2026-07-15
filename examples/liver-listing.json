@@ -1,0 +1,10 @@
+{
+  "board": "transplant",
+  "title": "Liver transplant listing evaluation",
+  "chief_complaint": "Decompensated cirrhosis referred for transplant evaluation",
+  "history": "52M with NASH cirrhosis, ascites, prior SBP x1, MELD-Na 24. Recent incomplete alcohol screen documentation. Strong family support.",
+  "vitals": "HR 88, BP 102/64, SpO2 96%",
+  "labs": "Tbili 4.2, INR 1.8, Cr 1.3, Na 132",
+  "imaging": "MRI: cirrhotic liver, 2.1 cm LI-RADS 5 lesion, patent portal vein",
+  "free_text": "Transplant board for list / defer / decline with psychosocial and oncology considerations."
+}

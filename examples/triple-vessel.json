@@ -1,0 +1,10 @@
+{
+  "board": "heart",
+  "title": "Severe three-vessel disease",
+  "chief_complaint": "Progressive angina on exertion for 6 weeks",
+  "history": "71M with diabetes, CKD stage 3, prior MI 8 years ago. STS score estimated intermediate.",
+  "vitals": "HR 72, BP 136/78, SpO2 97%",
+  "labs": "Hb 12.1, Cr 1.7, eGFR 42, HbA1c 8.1%",
+  "imaging": "Coronary angiogram: proximal LAD 90%, LCx 80%, RCA 75%. Echo LVEF 45%, mild MR.",
+  "free_text": "Heart Team consult for PCI vs CABG vs optimal medical therapy."
+}

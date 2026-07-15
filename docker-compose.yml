@@ -1,0 +1,10 @@
+services:
+  rounds:
+    build: .
+    ports:
+      - "8787:8787"
+    environment:
+      ROUNDS_USE_MOCK: "true"
+      ROUNDS_HOST: "0.0.0.0"
+    volumes:
+      - ./sessions:/app/sessions

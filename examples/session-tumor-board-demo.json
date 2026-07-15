@@ -1,0 +1,160 @@
+{
+  "id": "session-tumor-board-demo",
+  "board": "tumor",
+  "title": "Demo: Open Tumor Board - RUL mass",
+  "case": {
+    "board": "tumor",
+    "title": "Right upper lobe mass",
+    "chief_complaint": "Hemoptysis and weight loss",
+    "history": "68F, 40 pack-year smoking history",
+    "vitals": "Stable",
+    "labs": "Mild anemia",
+    "imaging": "3.4 cm RUL mass with hilar node",
+    "free_text": "Pre-recorded educational demo"
+  },
+  "events": [
+    {
+      "type": "session_start",
+      "turn": 0,
+      "content": "Opening Open Tumor Board",
+      "data": {
+        "board": "tumor",
+        "board_name": "Open Tumor Board",
+        "disclaimer": "Educational simulation only. Not medical advice. Not for clinical decision-making."
+      }
+    },
+    {
+      "type": "panel",
+      "turn": 0,
+      "content": "Dr. Nora Voss (Medical Oncology), Dr. Eliot Crane (Radiation Oncology), Dr. Mira Santos (Surgical Oncology), Dr. Ben Cho (Radiology), Dr. Lena Ortiz (Pathology)",
+      "data": {
+        "panel": [
+          {"id": "medonc", "name": "Dr. Nora Voss", "role": "Medical Oncologist", "specialty": "Medical Oncology", "color": "#9a4a6a"},
+          {"id": "radonc", "name": "Dr. Eliot Crane", "role": "Radiation Oncologist", "specialty": "Radiation Oncology", "color": "#7a6bb0"},
+          {"id": "surgonc", "name": "Dr. Mira Santos", "role": "Surgical Oncologist", "specialty": "Surgical Oncology", "color": "#c45c5c"},
+          {"id": "rad", "name": "Dr. Ben Cho", "role": "Radiologist", "specialty": "Radiology", "color": "#4a90a4"},
+          {"id": "path", "name": "Dr. Lena Ortiz", "role": "Pathologist", "specialty": "Pathology", "color": "#8a6a4a"}
+        ]
+      }
+    },
+    {
+      "type": "message",
+      "turn": 1,
+      "speaker_id": "rad",
+      "speaker_name": "Dr. Ben Cho",
+      "content": "Imaging shows a 3.4 cm spiculated RUL mass with an ipsilateral 1.6 cm hilar node. No obvious distant disease on current CT coverage. This is radiographically concerning for primary lung malignancy; tissue is essential before we commit to modality.",
+      "data": {"specialty": "Radiology"}
+    },
+    {
+      "type": "test_order",
+      "turn": 1,
+      "speaker_id": "path",
+      "speaker_name": "Dr. Lena Ortiz",
+      "content": "Ordered: Biopsy",
+      "data": {"test": "Biopsy"}
+    },
+    {
+      "type": "test_result",
+      "turn": 1,
+      "content": "Core biopsy: adenocarcinoma, TTF-1+, consistent with lung primary",
+      "data": {"test": "Biopsy", "result": "Core biopsy: adenocarcinoma, TTF-1+, consistent with lung primary"}
+    },
+    {
+      "type": "message",
+      "turn": 1,
+      "speaker_id": "path",
+      "speaker_name": "Dr. Lena Ortiz",
+      "content": "Pathology supports pulmonary adenocarcinoma. I recommend molecular testing and PD-L1 on the block before final systemic therapy sequencing.",
+      "data": {"specialty": "Pathology"}
+    },
+    {
+      "type": "differential",
+      "turn": 1,
+      "content": "Differential updated",
+      "data": {
+        "hypotheses": [
+          {"name": "NSCLC adenocarcinoma (clinical stage IIB–IIIA pending nodes)", "probability": 0.72, "rationale": "Imaging + TTF-1+ histology"},
+          {"name": "Small cell lung cancer", "probability": 0.08, "rationale": "Less likely given histology"},
+          {"name": "Metastasis from extrathoracic primary", "probability": 0.1, "rationale": "TTF-1 favors lung primary"}
+        ]
+      }
+    },
+    {
+      "type": "message",
+      "turn": 1,
+      "speaker_id": "surgonc",
+      "speaker_name": "Dr. Mira Santos",
+      "content": "If mediastinal staging is negative, this may be resectable. I want EBUS or mediastinoscopy before we call it surgical. I am not operating on imaging nodes alone.",
+      "data": {"specialty": "Surgical Oncology"}
+    },
+    {
+      "type": "message",
+      "turn": 1,
+      "speaker_id": "medonc",
+      "speaker_name": "Dr. Nora Voss",
+      "content": "Agree on staging first. If N2 disease is confirmed, neoadjuvant chemoimmunotherapy enters the conversation. ECOG 1 and limited comorbidities make her a candidate for aggressive curative-intent pathways.",
+      "data": {"specialty": "Medical Oncology"}
+    },
+    {
+      "type": "message",
+      "turn": 1,
+      "speaker_id": "radonc",
+      "speaker_name": "Dr. Eliot Crane",
+      "content": "If unresectable stage III, concurrent chemoradiation with consolidative immunotherapy is on the table. For resectable disease, adjuvant radiation is selective — not automatic.",
+      "data": {"specialty": "Radiation Oncology"}
+    },
+    {
+      "type": "message",
+      "turn": 2,
+      "speaker_id": "surgonc",
+      "speaker_name": "Dr. Mira Santos",
+      "content": "I will dissent from jumping straight to definitive chemoradiation until invasive mediastinal staging is done. Surgery still has a seat if N0–N1.",
+      "data": {"specialty": "Surgical Oncology"}
+    },
+    {
+      "type": "differential",
+      "turn": 2,
+      "content": "Differential updated",
+      "data": {
+        "hypotheses": [
+          {"name": "Resectable NSCLC after negative mediastinal staging", "probability": 0.48, "rationale": "Surgical pathway if N0/N1"},
+          {"name": "Unresectable stage III — chemoradiation pathway", "probability": 0.32, "rationale": "If N2 confirmed"},
+          {"name": "Neoadjuvant systemic therapy then resection", "probability": 0.28, "rationale": "Borderline resectable / N2 consideration"}
+        ]
+      }
+    },
+    {
+      "type": "consensus",
+      "turn": 0,
+      "speaker_id": "attending",
+      "speaker_name": "Attending Moderator",
+      "content": "Tumor Board consensus: treat as pulmonary adenocarcinoma pending full staging. Next steps: molecular/PD-L1 testing, invasive mediastinal staging, then reconvene for final modality selection.",
+      "data": {
+        "summary": "Tumor Board consensus: pulmonary adenocarcinoma; complete staging before locking modality.",
+        "recommendations": [
+          "Complete molecular panel and PD-L1",
+          "Invasive mediastinal staging (EBUS ± mediastinoscopy)",
+          "PET-CT if not already performed for full staging",
+          "Reconvene for final surgery vs neoadjuvant vs chemoradiation decision"
+        ],
+        "hypotheses": [
+          {"name": "Resectable NSCLC after negative mediastinal staging", "probability": 0.48, "rationale": "Preferred if staging allows"},
+          {"name": "Neoadjuvant systemic therapy then resection", "probability": 0.3, "rationale": "If borderline / limited N2"},
+          {"name": "Definitive chemoradiation ± immunotherapy", "probability": 0.22, "rationale": "If unresectable stage III"}
+        ],
+        "dissent": [
+          "Surgery group: do not default to definitive chemoradiation before invasive staging"
+        ],
+        "output_label": "Staging + ranked treatment plan"
+      }
+    },
+    {
+      "type": "session_end",
+      "turn": 0,
+      "content": "Session complete",
+      "data": {
+        "disclaimer": "Educational simulation only. Not medical advice. Not for clinical decision-making."
+      }
+    }
+  ]
+}

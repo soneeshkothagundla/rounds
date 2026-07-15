@@ -1,0 +1,10 @@
+{
+  "board": "rounds",
+  "title": "Fever of unclear source",
+  "chief_complaint": "5 days of fever, dry cough, and progressive dyspnea",
+  "history": "62M with hypertension and type 2 diabetes. No recent travel. No known sick contacts. Non-smoker. Vaccinations incomplete.",
+  "vitals": "T 38.9°C, HR 112, BP 98/62, RR 24, SpO2 91% on room air",
+  "labs": "WBC 15.2, Cr 1.4 (baseline 1.0), lactate pending",
+  "imaging": "CXR: right lower lobe infiltrate vs atelectasis",
+  "free_text": "ED presentation. Concern for pneumonia vs PE vs occult sepsis."
+}

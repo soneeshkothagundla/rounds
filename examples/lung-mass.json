@@ -1,0 +1,10 @@
+{
+  "board": "tumor",
+  "title": "Right upper lobe mass",
+  "chief_complaint": "Hemoptysis and 8 kg unintentional weight loss over 3 months",
+  "history": "68F, 40 pack-year smoking history, quit 2 years ago. No prior malignancy. ECOG 1.",
+  "vitals": "T 36.8, HR 78, BP 128/74, SpO2 96% RA",
+  "labs": "CBC mild anemia; CMP unremarkable; CEA pending",
+  "imaging": "CT chest: 3.4 cm RUL spiculated mass, ipsilateral hilar node 1.6 cm, no distant mets on chest/abdomen CT",
+  "free_text": "Biopsy pending. Presenting to tumor board for staging and treatment planning."
+}

@@ -1,0 +1,10 @@
+{
+  "board": "mm",
+  "title": "Missed early sepsis",
+  "chief_complaint": "Retrospective review: patient deteriorated overnight after floor admission",
+  "history": "54M admitted for presumed viral illness. Overnight: escalating O2, delayed lactate, antibiotics started 9 hours after triage.",
+  "vitals": "Admission: T 38.4, HR 118, BP 102/60, RR 22. Overnight nadir BP 82/50.",
+  "labs": "Lactate later 4.6; blood cultures grew E. coli",
+  "imaging": "CXR initially read as clear; later infiltrate appreciated",
+  "free_text": "M&M case. Focus on systems and cognitive failures, not individual blame."
+}
