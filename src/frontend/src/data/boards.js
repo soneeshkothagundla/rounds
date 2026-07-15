@@ -1,0 +1,171 @@
+export const BOARDS = [
+  {
+    id: 'rounds',
+    name: 'Rounds',
+    tagline: 'General diagnostic rounds',
+    description:
+      'Triage selects 3–5 specialists. They debate the differential, order tests, and converge on a ranked diagnosis.',
+    output_label: 'Ranked differential diagnosis',
+    triage: true,
+    panel: [
+      { id: 'im', name: 'Dr. Avery Chen', role: 'Attending', specialty: 'Internal Medicine', color: '#6b8cae' },
+      { id: 'cards', name: 'Dr. Jordan Hale', role: 'Cardiologist', specialty: 'Cardiology', color: '#c45c5c' },
+      { id: 'id', name: 'Dr. Priya Nair', role: 'Infectious Disease', specialty: 'Infectious Disease', color: '#3d9a7a' },
+      { id: 'pulm', name: 'Dr. Alex Rivera', role: 'Pulmonologist', specialty: 'Pulmonology', color: '#4a90a4' },
+    ],
+  },
+  {
+    id: 'tumor',
+    name: 'Open Tumor Board',
+    tagline: 'The first open tumor board',
+    description: 'Multidisciplinary oncology panel debates staging and ranked treatment options.',
+    output_label: 'Staging + ranked treatment plan',
+    triage: false,
+    panel: [
+      { id: 'medonc', name: 'Dr. Nora Voss', role: 'Medical Oncologist', specialty: 'Medical Oncology', color: '#9a4a6a' },
+      { id: 'radonc', name: 'Dr. Eliot Crane', role: 'Radiation Oncologist', specialty: 'Radiation Oncology', color: '#7a6bb0' },
+      { id: 'surgonc', name: 'Dr. Mira Santos', role: 'Surgical Oncologist', specialty: 'Surgical Oncology', color: '#c45c5c' },
+      { id: 'rad', name: 'Dr. Ben Cho', role: 'Radiologist', specialty: 'Radiology', color: '#4a90a4' },
+      { id: 'path', name: 'Dr. Lena Ortiz', role: 'Pathologist', specialty: 'Pathology', color: '#8a6a4a' },
+    ],
+  },
+  {
+    id: 'heart',
+    name: 'Open Heart Team',
+    tagline: 'Guideline-style revascularization debate',
+    description: 'Interventional cardiology, CT surgery, and imaging debate PCI vs CABG vs medical therapy.',
+    output_label: 'Revascularization / valve plan',
+    triage: false,
+    panel: [
+      { id: 'ic', name: 'Dr. Ava Kim', role: 'Interventional Cardiologist', specialty: 'Interventional Cardiology', color: '#c45c5c' },
+      { id: 'cts', name: 'Dr. Marcus Reed', role: 'Cardiothoracic Surgeon', specialty: 'Cardiothoracic Surgery', color: '#6b8cae' },
+      { id: 'cimg', name: 'Dr. Sofia Berg', role: 'Cardiac Imager', specialty: 'Cardiac Imaging', color: '#4a90a4' },
+      { id: 'hf', name: 'Dr. Theo Grant', role: 'Heart Failure', specialty: 'Advanced Heart Failure', color: '#7a6bb0' },
+      { id: 'anes', name: 'Dr. Nina Patel', role: 'Cardiac Anesthesiologist', specialty: 'Cardiac Anesthesia', color: '#3d9a7a' },
+    ],
+  },
+  {
+    id: 'stroke',
+    name: 'Open Stroke Board',
+    tagline: 'Clocked neurovascular decision theater',
+    description: 'Stroke neurology, neuroradiology, and neurosurgery debate tPA / thrombectomy against the clock.',
+    output_label: 'tPA / thrombectomy decision path',
+    triage: false,
+    panel: [
+      { id: 'strokeneu', name: 'Dr. Hannah Cole', role: 'Stroke Neurologist', specialty: 'Stroke Neurology', color: '#7a6bb0' },
+      { id: 'neurorad', name: 'Dr. Omar Farid', role: 'Neuroradiologist', specialty: 'Neuroradiology', color: '#4a90a4' },
+      { id: 'nsurg', name: 'Dr. Grace Liu', role: 'Neurosurgeon', specialty: 'Neurosurgery', color: '#c45c5c' },
+      { id: 'emstroke', name: 'Dr. Pete Alvarez', role: 'Emergency Physician', specialty: 'Emergency Medicine', color: '#c46b3a' },
+      { id: 'icu', name: 'Dr. Kim Nguyen', role: 'Neurocritical Care', specialty: 'ICU', color: '#3d9a7a' },
+    ],
+  },
+  {
+    id: 'mm',
+    name: 'Open M&M',
+    tagline: 'Morbidity & mortality conference',
+    description: 'Retrospective root-cause analysis after an adverse outcome — systems, not blame.',
+    output_label: 'Root-cause analysis + systems recommendations',
+    triage: false,
+    panel: [
+      { id: 'chair', name: 'Dr. Ellen Marsh', role: 'M&M Chair', specialty: 'Quality & Safety', color: '#6b8cae' },
+      { id: 'primary', name: 'Dr. Chris Yoon', role: 'Primary Service', specialty: 'Internal Medicine', color: '#8a6a4a' },
+      { id: 'pathmm', name: 'Dr. Ruth Adler', role: 'Pathologist', specialty: 'Pathology', color: '#9a4a6a' },
+      { id: 'nursing', name: 'RN Dana Wells', role: 'Charge Nurse', specialty: 'Nursing', color: '#3d9a7a' },
+      { id: 'risk', name: 'Jordan Blake', role: 'Risk / Safety Officer', specialty: 'Patient Safety', color: '#b08a3e' },
+    ],
+  },
+  {
+    id: 'ethics',
+    name: 'Open Ethics Consult',
+    tagline: 'Goals of care without pretending certainty',
+    description: 'Ethics, palliative care, and the primary team frame values, options, and next conversations.',
+    output_label: 'Values framing + recommended next conversation',
+    triage: false,
+    panel: [
+      { id: 'ethics', name: 'Dr. Amira Sol', role: 'Ethics Chair', specialty: 'Clinical Ethics', color: '#7a6bb0' },
+      { id: 'pall', name: 'Dr. Victor Lang', role: 'Palliative Care', specialty: 'Palliative Medicine', color: '#6b8cae' },
+      { id: 'primeth', name: 'Dr. Tess Moreno', role: 'Primary Attending', specialty: 'Internal Medicine', color: '#8a6a4a' },
+      { id: 'sw', name: 'Maya Cruz, LCSW', role: 'Social Work', specialty: 'Social Work', color: '#3d9a7a' },
+      { id: 'chap', name: 'Rev. Paul Okeke', role: 'Chaplain', specialty: 'Spiritual Care', color: '#b08a3e' },
+    ],
+  },
+  {
+    id: 'transplant',
+    name: 'Open Transplant Board',
+    tagline: 'Listing, contraindications, allocation framing',
+    description: 'Transplant surgery, medicine, immunology, and psychosocial review debate listing readiness.',
+    output_label: 'Listing recommendation + contraindications',
+    triage: false,
+    panel: [
+      { id: 'txsurg', name: 'Dr. Helen Park', role: 'Transplant Surgeon', specialty: 'Transplant Surgery', color: '#c45c5c' },
+      { id: 'txmed', name: 'Dr. Luis Ortega', role: 'Transplant Medicine', specialty: 'Transplant Hepatology', color: '#6b8cae' },
+      { id: 'immuno', name: 'Dr. Yuki Sato', role: 'Transplant Immunologist', specialty: 'Immunology', color: '#7a6bb0' },
+      { id: 'cards_tx', name: 'Dr. Irene Cho', role: 'Cardiology Liaison', specialty: 'Cardiology', color: '#4a90a4' },
+      { id: 'sw_tx', name: 'Asha Rahman, LCSW', role: 'Psychosocial', specialty: 'Social Work', color: '#3d9a7a' },
+      { id: 'ethics_tx', name: 'Dr. Neil Abram', role: 'Ethics', specialty: 'Clinical Ethics', color: '#b08a3e' },
+    ],
+  },
+]
+
+export const SEEDS = {
+  tumor: [
+    ['Non-small cell lung cancer', 0.55],
+    ['Small cell lung cancer', 0.2],
+    ['Metastasis from extrathoracic primary', 0.15],
+  ],
+  heart: [
+    ['Severe multivessel CAD', 0.6],
+    ['Left main disease', 0.25],
+    ['Nonischemic cardiomyopathy', 0.1],
+  ],
+  stroke: [
+    ['Acute ischemic stroke LVO', 0.7],
+    ["Seizure with Todd's paresis", 0.15],
+    ['Intracerebral hemorrhage', 0.1],
+  ],
+  mm: [
+    ['Delayed sepsis recognition', 0.55],
+    ['Communication failure at handoff', 0.3],
+    ['Inadequate early antibiotics', 0.25],
+  ],
+  ethics: [
+    ['Unclear goals of care', 0.5],
+    ['Surrogate conflict', 0.3],
+    ['Decisional incapacity', 0.25],
+  ],
+  transplant: [
+    ['Appropriate transplant candidate with caveats', 0.45],
+    ['Defer for psychosocial optimization', 0.3],
+    ['Relative contraindication — infection risk', 0.2],
+  ],
+  rounds: [
+    ['Community-acquired pneumonia', 0.4],
+    ['Pulmonary embolism', 0.25],
+    ['Occult malignancy', 0.15],
+  ],
+}
+
+export const TESTS = {
+  tumor: ['CT chest', 'Biopsy'],
+  heart: ['EKG', 'Troponin', 'Cath'],
+  stroke: ['CTA', 'MRI'],
+  mm: ['CBC', 'Lactate', 'Cultures'],
+  ethics: [],
+  transplant: ['MRI', 'BMP'],
+  rounds: ['CBC', 'BMP', 'CT'],
+}
+
+export const LAB_RESULTS = {
+  Biopsy: 'Core biopsy: adenocarcinoma, TTF-1+, consistent with lung primary',
+  'CT chest': 'RUL spiculated mass 3.4 cm with ipsilateral hilar node',
+  EKG: 'NSR, no ST elevation, nonspecific T-wave changes',
+  Troponin: 'hs-Troponin 86 ng/L — elevated',
+  Cath: '3VD: proximal LAD 90%, mid LCx 80%, RCA 70%',
+  CTA: 'CTA head/neck: left M1 occlusion, ASPECTS 8, good collaterals',
+  MRI: 'DWI restriction left MCA — acute infarct; no bleed',
+  CBC: 'WBC 14.2, Hb 11.8, Plt 220 — mild leukocytosis',
+  Lactate: 'Lactate 3.8 — elevated, concerning for hypoperfusion',
+  Cultures: 'Blood cultures: Gram-negative rods — prelim E. coli',
+  BMP: 'Na 138, K 4.1, Cr 1.0, Glu 112 — unremarkable',
+  CT: 'No PE; right lower lobe infiltrate',
+}
